@@ -1,0 +1,5 @@
+torch>=2.3
+f5-tts
+soundfile
+numpy
+scipy

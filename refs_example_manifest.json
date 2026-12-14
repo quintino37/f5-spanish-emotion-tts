@@ -1,0 +1,14 @@
+{
+  "speaker_a": {
+    "neutral": {
+      "file": "speaker_a_neutral.wav",
+      "text": "Hola a todos, esta es una muestra de voz clara y natural en español.",
+      "dur": 5.5
+    },
+    "happy": {
+      "file": "speaker_a_happy.wav",
+      "text": "¡Qué pasada, esto funciona rapidísimo en local!",
+      "dur": 4.2
+    }
+  }
+}
